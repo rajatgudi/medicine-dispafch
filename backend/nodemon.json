@@ -1,0 +1,10 @@
+{
+  "watch": [
+    "src"
+  ],
+  "ignore": [
+    "src/**/*.spec.ts"
+  ],
+  "ext": "*",
+  "exec": "tsx ./src/index.ts"
+}

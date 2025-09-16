@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Projects\MedDiscpatch\backend\src\index.ts">
+<testcase time="0" name="C:\Projects\MedDiscpatch\backend\src\index.ts" classname="C:\Projects\MedDiscpatch\backend\src\index" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="1" name="C:\Projects\MedDiscpatch\backend\src\server.ts">
+<testcase time="0" name="org.eslint.@typescript-eslint/no-explicit-any" classname="C:\Projects\MedDiscpatch\backend\src\server"><failure message="Unexpected any. Specify a different type."><![CDATA[line 6, col 19, Error - Unexpected any. Specify a different type. (@typescript-eslint/no-explicit-any)]]></failure></testcase>
+</testsuite>
+</testsuites>
